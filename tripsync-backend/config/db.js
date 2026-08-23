@@ -8,7 +8,7 @@ let mongod = null;
 
 const connectDB = async () => {
   try {
-    const mongoUri = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/tripsync';
+    const mongoUri = process.env.MONGODB_URI || 'mongodb+srv://devangidhaila19_db_user:Qplcl0EPgiOhlBvW@cluster0.9cpbras.mongodb.net/?appName=Cluster0';
     const conn = await mongoose.connect(mongoUri, {
       serverSelectionTimeoutMS: 2500,
     });
