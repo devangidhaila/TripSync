@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "start": "node tripsync-backend/server.js",
     "build": "vite build",
     "preview": "vite preview"
   },
